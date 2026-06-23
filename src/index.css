@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Main Backgrounds (Warm Sand/Beige from image) */
+  --color-beige-50: #f0ebe1;
+  --color-beige-100: #e8e1d5;
+  --color-beige-200: #dfd6c8;
+  --color-beige-300: #d5c8b5;
+  --color-beige-400: #c2ad91;
+  --color-beige-500: #b39773;
+  --color-beige-600: #a3825e;
+  --color-beige-700: #886a4e;
+  --color-beige-800: #705843;
+  --color-beige-900: #5c4939;
+
+  /* Accents (Replacing Gold with Deep Brown Accents) */
+  --color-gold-400: #8c705b;
+  --color-gold-500: #4a3525;
+  --color-gold-600: #362417;
+
+  /* Text and Dark Backgrounds (Replacing Gray with Warm Espresso) */
+  --color-gray-900: #362417;
+  --color-gray-800: #4a3525;
+  --color-gray-700: #5e4634;
+  --color-gray-600: #735845;
+  --color-gray-500: #8c705b;
+  --color-gray-400: #a68a76;
+  --color-gray-300: #c0a896;
+  --color-gray-200: #d9ccc3;
+  --color-gray-100: #e6dcd5;
+  --color-gray-50: #f2ede9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-beige-50 text-gray-900 font-sans antialiased;
+}
+
